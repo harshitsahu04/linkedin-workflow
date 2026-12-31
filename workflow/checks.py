@@ -37,7 +37,7 @@ def check(draft: Draft) -> list[str]:
         else:
             problems.append(f"Unknown claim kind: {claim.kind!r}")
 
-    for m in re.finditer(r"\d[\d,.]*", text):
+    for m in re.finditer(r"\d+(?:[.,]\d+)*", text):
         if not all(covered[m.start():m.end()]):
             problems.append(f"Number is not part of any listed claim: {m.group()!r}")
     return problems

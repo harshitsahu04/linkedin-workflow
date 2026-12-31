@@ -29,6 +29,10 @@ class Checks(unittest.TestCase):
         d = good(); d.text += " It saved 5 hours."
         self.assertIn("'5'", check(d)[0])
 
+    def test_punctuation_after_number(self):
+        d = Draft("x", "I ran 20, then stopped.", [Claim("I ran 20", "personal", confirmed=True)])
+        self.assertEqual(check(d), [])
+
     def test_generic_phrase_and_length(self):
         self.assertTrue(check(Draft("x", "This is a game changer")))
         self.assertTrue(check(Draft("x", "a" * 3001)))
