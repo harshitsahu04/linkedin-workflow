@@ -1,0 +1,4 @@
+__pycache__/
+.env
+# Unposted drafts stay private
+drafts/

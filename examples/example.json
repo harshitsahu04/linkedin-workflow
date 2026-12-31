@@ -1,0 +1,14 @@
+{
+  "id": "example",
+  "text": "LinkedIn's API lets one member make 150 requests a day.",
+  "claims": [
+    {
+      "quote": "150 requests a day",
+      "kind": "external",
+      "source": "https://learn.microsoft.com/en-us/linkedin/consumer/integrations/self-serve/share-on-linkedin",
+      "confirmed": false
+    }
+  ],
+  "status": "draft",
+  "approved_hash": ""
+}
